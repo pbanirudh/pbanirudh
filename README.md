@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/pbanirudh"><img src="https://img.shields.io/badge/GitHub-pbanirudh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/pbanirudh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/anirudh-p-b-807831373/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:pbanirudh08@gmail.com"><img src="https://img.shields.io/badge/Email-pbanirudh08@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
